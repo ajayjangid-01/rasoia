@@ -1,0 +1,6 @@
+{
+  "name": "English Rasoi",
+  "description": "Fine Dining Restaurant at World Trade Park, Jaipur",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

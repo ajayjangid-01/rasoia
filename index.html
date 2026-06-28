@@ -1,0 +1,2157 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Rasoi | Fine Dining at World Trade Park, Jaipur</title>
+  <meta name="description" content="Situated on the 3rd floor of World Trade Park Mall, Jaipur, English Rasoi offers a premium multi-cuisine fine dining experience with spectacular city views.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandMaroon: '#6B1A1A',
+            brandGold: '#D4A017',
+            brandGoldLight: '#F5D066',
+            brandWarmBlack: '#0D0D0D',
+            brandCharcoal: '#1A1A1A',
+            brandCream: '#F5F0E8',
+            brandDeepRed: '#8B0000',
+            brandSmoke: 'rgba(245,240,232,0.08)',
+          },
+          fontFamily: {
+            playfair: ['"Playfair Display"', 'serif'],
+            lato: ['Lato', 'sans-serif'],
+            cormorant: ['"Cormorant Garamond"', 'serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <style>
+    /* Custom Styling & Animations */
+    body {
+      background-color: #0D0D0D;
+      color: #F5F0E8;
+      font-family: 'Lato', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0D0D0D;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #6B1A1A;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4A017;
+    }
+
+    /* Gold Text Gradient */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #D4A017, #F5D066, #D4A017);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Dark Glassmorphism */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(212, 160, 23, 0.15);
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .glass-card-hover:hover {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(212, 160, 23, 0.4);
+      transform: translateY(-8px);
+      box-shadow: 0 10px 30px rgba(212, 160, 23, 0.15);
+    }
+
+    /* Radial Gradient Background for Hero */
+    .hero-radial-bg {
+      background: radial-gradient(circle at center, rgba(107, 26, 26, 0.4) 0%, rgba(13, 13, 13, 1) 75%);
+    }
+
+    /* Pulsing Glow Ring */
+    .pulsing-glow {
+      position: absolute;
+      width: 450px;
+      height: 450px;
+      background: radial-gradient(circle, rgba(212, 160, 23, 0.15) 0%, rgba(107, 26, 26, 0.05) 50%, rgba(0, 0, 0, 0) 100%);
+      border-radius: 50%;
+      animation: pulseGlow 4s infinite alternate ease-in-out;
+      z-index: 1;
+      pointer-events: none;
+    }
+    @keyframes pulseGlow {
+      0% { transform: scale(0.9); opacity: 0.6; }
+      100% { transform: scale(1.1); opacity: 0.9; }
+    }
+
+    /* Floating Animations */
+    @keyframes floatParticleY {
+      0% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-25px) rotate(180deg); }
+      100% { transform: translateY(0px) rotate(360deg); }
+    }
+    .floating-particle {
+      animation: floatParticleY 8s infinite ease-in-out;
+    }
+    .floating-particle-slow {
+      animation: floatParticleY 12s infinite ease-in-out;
+    }
+    .floating-particle-fast {
+      animation: floatParticleY 6s infinite ease-in-out;
+    }
+
+    /* Bokeh Lights */
+    @keyframes floatBokeh {
+      0% { transform: translate(0, 0); opacity: 0.2; }
+      50% { transform: translate(40px, -50px); opacity: 0.5; }
+      100% { transform: translate(-20px, -100px); opacity: 0; }
+    }
+    .bokeh-dot {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(212, 160, 23, 0.2);
+      filter: blur(15px);
+      animation: floatBokeh 10s infinite linear;
+      pointer-events: none;
+    }
+
+    /* Typewriter effect */
+    .typewriter-text {
+      border-right: 2px solid #D4A017;
+      white-space: nowrap;
+      margin: 0 auto;
+      letter-spacing: 0.05em;
+      animation: blinkCursor 0.75s step-end infinite;
+    }
+    @keyframes blinkCursor {
+      from, to { border-color: transparent }
+      50% { border-color: #D4A017; }
+    }
+
+    /* Button Ripple CSS */
+    .ripple-btn {
+      position: relative;
+      overflow: hidden;
+      transition: background-color 0.3s, transform 0.2s, box-shadow 0.3s;
+    }
+    .ripple-btn:active {
+      transform: scale(0.98);
+    }
+    .ripple {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      transform: scale(0);
+      animation: rippleEffect 0.6s linear;
+      pointer-events: none;
+    }
+    @keyframes rippleEffect {
+      to {
+        transform: scale(4);
+        opacity: 0;
+      }
+    }
+
+    /* 3D Perspective Container */
+    .perspective-container {
+      perspective: 1000px;
+    }
+    .tilt-card {
+      transition: transform 0.1s ease, box-shadow 0.3s ease;
+      transform-style: preserve-3d;
+    }
+
+    /* Shimmer Effect for Gallery Cards */
+    .shimmer-placeholder {
+      background: linear-gradient(90deg, #1A1A1A 25%, #2B2B2B 50%, #1A1A1A 75%);
+      background-size: 200% 100%;
+      animation: shimmer 1.5s infinite;
+    }
+    @keyframes shimmer {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+
+    /* Scroll Reveal Initial States */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Modal Animation */
+    .modal-overlay {
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(10px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .modal-content {
+      transform: scale(0.9) translateY(20px);
+      transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    .modal-overlay.active .modal-content {
+      transform: scale(1) translateY(0);
+    }
+
+    /* Checkmark drawing animation */
+    .checkmark-circle {
+      stroke-dasharray: 166;
+      stroke-dashoffset: 166;
+      stroke-width: 2;
+      stroke-miterlimit: 10;
+      stroke: #D4A017;
+      fill: none;
+      animation: strokeCheck 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+    }
+    .checkmark-check {
+      transform-origin: 50% 50%;
+      stroke-dasharray: 48;
+      stroke-dashoffset: 48;
+      stroke: #D4A017;
+      stroke-width: 3;
+      fill: none;
+      animation: strokeCheck 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.6s forwards;
+    }
+    @keyframes strokeCheck {
+      100% { stroke-dashoffset: 0; }
+    }
+
+    /* Admin Shake Animation */
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      10%, 30%, 50%, 70%, 90% { transform: translateX(-6px); }
+      20%, 40%, 60%, 80% { transform: translateX(6px); }
+    }
+    .shake-error {
+      animation: shake 0.5s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-brandWarmBlack text-brandCream antialiased selection:bg-brandMaroon selection:text-brandGold">
+
+  <!-- ==================== BACKGROUND BOKEH / PARTICLES ==================== -->
+  <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
+    <div class="bokeh-dot w-64 h-64 top-1/4 left-10" style="animation-delay: 0s; animation-duration: 15s;"></div>
+    <div class="bokeh-dot w-96 h-96 top-2/3 right-12" style="animation-delay: 2s; animation-duration: 22s;"></div>
+    <div class="bokeh-dot w-48 h-48 bottom-10 left-1/3" style="animation-delay: 5s; animation-duration: 12s;"></div>
+  </div>
+
+  <!-- ==================== 2. NAVIGATION BAR ==================== -->
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-5 px-6 md:px-12">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <!-- Logo: ER Monogram and Text -->
+      <a href="#home" class="flex items-center space-x-3 group" id="nav-logo">
+        <div class="w-10 h-10 rounded-full border-2 border-brandGold flex items-center justify-center bg-brandMaroon/40 group-hover:border-brandGoldLight group-hover:bg-brandMaroon transition-all duration-300">
+          <span class="font-playfair font-bold text-brandGold group-hover:text-brandCream text-lg">ER</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-playfair text-xl md:text-2xl font-bold tracking-wider gold-gradient-text">English Rasoi</span>
+          <span class="text-[9px] uppercase tracking-[0.25em] text-brandCream/60">Fine Dining</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <div class="hidden lg:flex items-center space-x-8 font-lato text-sm tracking-widest font-medium text-brandCream/80 uppercase">
+        <a href="#home" class="hover:text-brandGold transition-colors duration-300">Home</a>
+        <a href="#about" class="hover:text-brandGold transition-colors duration-300">About</a>
+        <a href="#menu" class="hover:text-brandGold transition-colors duration-300">Menu</a>
+        <a href="#gallery" class="hover:text-brandGold transition-colors duration-300">Gallery</a>
+        <a href="#reservations" class="hover:text-brandGold transition-colors duration-300">Reservations</a>
+        <a href="#contact" class="hover:text-brandGold transition-colors duration-300">Contact</a>
+      </div>
+
+      <!-- Desktop Reservation Button and Phone -->
+      <div class="hidden lg:flex items-center space-x-6">
+        <a href="tel:+919929995722" class="flex items-center space-x-2 text-brandGold hover:text-brandGoldLight transition-colors duration-300 text-sm font-medium">
+          <!-- Telephone SVG Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1.003 1.003 0 00-.91 1.178l-1.251 1.251a11.149 11.149 0 004.812 4.812l1.251-1.251a1.003 1.003 0 001.178-.91l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+          <span class="tracking-wider">+91 9929995722</span>
+        </a>
+        <a href="#reservations" class="ripple-btn border border-brandGold hover:bg-brandGold hover:text-brandWarmBlack text-brandGold font-lato text-xs tracking-widest uppercase font-bold py-2.5 px-5 rounded-sm transition-all duration-300">
+          Book Table
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <button id="mobile-menu-btn" class="lg:hidden flex flex-col justify-between w-6 h-4.5 cursor-pointer z-50 group" aria-label="Toggle Menu">
+        <span class="w-full h-[2px] bg-brandGold group-hover:bg-brandGoldLight transition-transform duration-300 origin-left" id="bar1"></span>
+        <span class="w-full h-[2px] bg-brandGold group-hover:bg-brandGoldLight transition-opacity duration-300" id="bar2"></span>
+        <span class="w-full h-[2px] bg-brandGold group-hover:bg-brandGoldLight transition-transform duration-300 origin-left" id="bar3"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer Overlay -->
+    <div id="mobile-drawer" class="fixed inset-0 w-full h-screen bg-brandWarmBlack/98 flex flex-col justify-center items-center z-40 transition-all duration-500 opacity-0 pointer-events-none transform -translate-y-10">
+      <div class="flex flex-col items-center space-y-6 font-playfair text-2xl tracking-wider font-semibold">
+        <a href="#home" class="mobile-nav-link text-brandCream hover:text-brandGold transition-colors duration-300">Home</a>
+        <a href="#about" class="mobile-nav-link text-brandCream hover:text-brandGold transition-colors duration-300">About</a>
+        <a href="#menu" class="mobile-nav-link text-brandCream hover:text-brandGold transition-colors duration-300">Menu</a>
+        <a href="#gallery" class="mobile-nav-link text-brandCream hover:text-brandGold transition-colors duration-300">Gallery</a>
+        <a href="#reservations" class="mobile-nav-link text-brandCream hover:text-brandGold transition-colors duration-300">Reservations</a>
+        <a href="#contact" class="mobile-nav-link text-brandCream hover:text-brandGold transition-colors duration-300">Contact</a>
+      </div>
+      <div class="mt-12 flex flex-col items-center space-y-4">
+        <a href="tel:+919929995722" class="text-brandGold font-lato text-base tracking-widest font-bold">+91 9929995722</a>
+        <a href="#reservations" class="mobile-nav-link ripple-btn bg-brandGold text-brandWarmBlack font-lato text-sm tracking-widest uppercase font-bold py-3 px-8 rounded-sm">
+          Reserve Now
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== 1. HERO SECTION & INTERACTIVE 3D STAGE ==================== -->
+  <header id="home" class="relative w-full min-h-screen flex items-center justify-center overflow-hidden z-20 bg-brandWarmBlack pt-24 pb-16 lg:py-0">
+    <!-- Pulsing golden glow behind restaurant name -->
+    <div class="pulsing-glow"></div>
+
+    <!-- Parallax Background Elements & 3D Food Particles -->
+    <div class="absolute inset-0 pointer-events-none z-10 overflow-hidden" id="hero-parallax-bg">
+      <!-- Food Particles Floating with CSS rotates/translates and Mouse Parallax -->
+      <div class="floating-particle-slow absolute text-5xl opacity-45 select-none cursor-default" style="top: 15%; left: 8%; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.5));" data-parallax-depth="30">🍛</div>
+      <div class="floating-particle-fast absolute text-6xl opacity-35 select-none cursor-default" style="top: 25%; right: 10%; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.5));" data-parallax-depth="-20">🍢</div>
+      <div class="floating-particle absolute text-5xl opacity-40 select-none cursor-default" style="bottom: 15%; left: 12%; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.5));" data-parallax-depth="45">🌿</div>
+      <div class="floating-particle-slow absolute text-6xl opacity-30 select-none cursor-default" style="bottom: 12%; right: 15%; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.5));" data-parallax-depth="-40">🍕</div>
+      <div class="floating-particle absolute text-4xl opacity-50 select-none cursor-default" style="top: 45%; right: 4%; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.5));" data-parallax-depth="25">🌶️</div>
+      <div class="floating-particle-fast absolute text-5xl opacity-40 select-none cursor-default" style="bottom: 45%; left: 3%; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.5));" data-parallax-depth="-15">🧄</div>
+    </div>
+
+    <!-- Main Content Grid -->
+    <div class="relative max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center z-30 w-full">
+      
+      <!-- Left Column: Majestic Brand Details -->
+      <div class="lg:col-span-6 text-center lg:text-left flex flex-col items-center lg:items-start space-y-6" id="hero-content">
+        
+        <!-- 4.8 Rating Floating Badge -->
+        <div class="transform hover:scale-105 transition-transform duration-300 cursor-pointer">
+          <span class="inline-flex items-center space-x-2 bg-brandMaroon/90 backdrop-blur-md border border-brandGold/40 px-4 py-2 rounded-full text-xs font-bold tracking-widest uppercase text-brandCream">
+            <span class="text-brandGold">★</span>
+            <span>4.8 Rated on Google</span>
+            <span class="text-brandCream/40">|</span>
+            <span class="text-brandGold">1,788 Reviews</span>
+          </span>
+        </div>
+
+        <!-- Main Restaurant Name Title with Gold Gradient -->
+        <h1 class="font-playfair text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight uppercase drop-shadow-2xl leading-none">
+          <span class="gold-gradient-text block">English Rasoi</span>
+        </h1>
+
+        <!-- Elegant Subtitle -->
+        <p class="font-cormorant text-xl sm:text-2xl md:text-3xl italic tracking-wider text-brandCream/95">
+          Fine Dining | World Trade Park, Jaipur
+        </p>
+
+        <!-- Typewriter Tagline -->
+        <div class="h-8 flex items-center">
+          <h2 id="typewriter-tagline" class="font-lato text-sm sm:text-base md:text-lg uppercase tracking-[0.25em] text-brandGold font-bold typewriter-text"></h2>
+        </div>
+
+        <!-- Description Paragraph -->
+        <p class="font-lato text-xs md:text-sm text-brandCream/70 tracking-wide max-w-lg leading-relaxed uppercase">
+          Step into a curated atmosphere of architectural grandeur and discover a world-class fusion of traditional Indian heritage, exquisite presentation, and gourmet innovation.
+        </p>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-col sm:flex-row items-center gap-5 w-full sm:w-auto pt-4">
+          <a href="#reservations" class="ripple-btn w-full sm:w-auto bg-brandMaroon hover:bg-brandMaroon/90 text-brandCream font-lato text-xs tracking-widest uppercase font-bold py-4 px-10 rounded-sm shadow-xl hover:shadow-brandMaroon/20 hover:scale-[1.02] transition-all duration-300 text-center">
+            Reserve a Table
+          </a>
+          <a href="#menu" class="ripple-btn w-full sm:w-auto border-2 border-brandGold/80 hover:border-brandGold hover:bg-brandGold/10 text-brandGold font-lato text-xs tracking-widest uppercase font-bold py-4 px-10 rounded-sm shadow-xl hover:scale-[1.02] transition-all duration-300 text-center">
+            View Menu
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Interactive 3D Bento Showcase -->
+      <div class="lg:col-span-6 relative w-full h-[55vh] md:h-[65vh] flex items-center justify-center perspective-[1500px]" id="hero-3d-stage">
+        
+        <!-- Interactive 3D Card 1: Starters -->
+        <div class="absolute w-[190px] h-[250px] md:w-[240px] md:h-[310px] rounded-2xl overflow-hidden border border-brandGold/30 shadow-2xl transition-all duration-300 ease-out cursor-pointer group" 
+             style="transform: translate3d(-28%, -15%, 50px) rotateY(-18deg) rotateX(12deg); transform-style: preserve-3d;" 
+             id="hero-card-1" data-parallax-depth="40">
+          <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style="background-image: url('https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&q=80');"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-brandWarmBlack via-brandWarmBlack/20 to-transparent"></div>
+          <div class="absolute inset-x-0 bottom-0 p-5 transform" style="transform: translateZ(30px);">
+            <span class="inline-block px-2 py-0.5 bg-brandGold text-[8px] font-bold tracking-widest uppercase text-brandWarmBlack rounded-full mb-1.5">Signature Starter</span>
+            <h3 class="font-playfair text-base md:text-lg font-bold text-brandCream">Paneer Tikka</h3>
+            <p class="font-lato text-[9px] text-brandCream/70 mt-0.5 uppercase tracking-widest">Char-broiled clay-oven specialty</p>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Card 2: Maincourse -->
+        <div class="absolute w-[190px] h-[250px] md:w-[240px] md:h-[310px] rounded-2xl overflow-hidden border border-brandGold/30 shadow-2xl transition-all duration-300 ease-out cursor-pointer group" 
+             style="transform: translate3d(28%, 15%, -40px) rotateY(18deg) rotateX(-8deg); transform-style: preserve-3d;" 
+             id="hero-card-2" data-parallax-depth="-30">
+          <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style="background-image: url('https://images.unsplash.com/photo-1593001874117-1f9dbd529e2f?auto=format&fit=crop&w=600&q=80');"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-brandWarmBlack via-brandWarmBlack/20 to-transparent"></div>
+          <div class="absolute inset-x-0 bottom-0 p-5 transform" style="transform: translateZ(30px);">
+            <span class="inline-block px-2 py-0.5 bg-brandMaroon text-[8px] font-bold tracking-widest uppercase text-brandCream rounded-full mb-1.5">Royal Classic</span>
+            <h3 class="font-playfair text-base md:text-lg font-bold text-brandCream">Hara Bhara Kebab</h3>
+            <p class="font-lato text-[9px] text-brandCream/70 mt-0.5 uppercase tracking-widest">Minced greens & fresh spice patty</p>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Card 3: Dessert -->
+        <div class="absolute w-[160px] h-[200px] md:w-[190px] md:h-[240px] rounded-2xl overflow-hidden border-2 border-brandGold/65 shadow-[0_20px_50px_rgba(212,160,23,0.35)] transition-all duration-300 ease-out cursor-pointer group" 
+             style="transform: translate3d(0%, 5%, 110px) rotateY(0deg); transform-style: preserve-3d;" 
+             id="hero-card-3" data-parallax-depth="75">
+          <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" style="background-image: url('https://images.unsplash.com/photo-1601303589007-87cbd3e06183?auto=format&fit=crop&w=600&q=80');"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-brandWarmBlack via-brandWarmBlack/10 to-transparent"></div>
+          <div class="absolute inset-x-0 bottom-0 p-4 transform" style="transform: translateZ(40px);">
+            <span class="inline-block px-2 py-0.5 bg-brandGold text-[7px] font-bold tracking-widest uppercase text-brandWarmBlack rounded-full mb-1">Imperial Dessert</span>
+            <h3 class="font-playfair text-sm md:text-base font-bold text-brandCream">Gulab Jamun</h3>
+            <p class="font-lato text-[8px] text-brandCream/70 mt-0.5 uppercase tracking-widest">Warm syrup dumplings</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Mouse Interaction Tooltip / Instruction bottom label -->
+    <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center space-y-1 opacity-65 z-30 pointer-events-none">
+      <span class="font-lato text-[9px] uppercase tracking-[0.2em] text-brandCream/50">Move cursor to tilt 3D landscape</span>
+      <div class="w-12 h-[1px] bg-brandGold/30"></div>
+    </div>
+  </header>
+
+  <!-- ==================== 3. ABOUT / STORY SECTION ==================== -->
+  <section id="about" class="relative py-24 px-6 md:px-12 bg-brandWarmBlack border-l-4 border-brandMaroon/55 reveal z-10">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Text Description Content -->
+      <div class="lg:col-span-7 space-y-6">
+        <span class="font-cormorant text-lg italic text-brandGold tracking-widest block">The Legacy of Gastronomy</span>
+        <h2 class="font-playfair text-4xl md:text-5xl font-bold tracking-tight text-brandCream">
+          Where Every Bite <br class="hidden sm:inline" /> <span class="gold-gradient-text">Tells a Story</span>
+        </h2>
+        <div class="w-16 h-[2px] bg-brandGold"></div>
+        <p class="font-lato text-base md:text-lg text-brandCream/85 leading-relaxed">
+          Nestled on the 3rd floor of World Trade Park with panoramic city views of Jaipur, English Rasoi is more than a restaurant — it's an experience. Since February 2022, we've been crafting memories through gourmet food and luxury hospitality.
+        </p>
+        <p class="font-lato text-brandCream/70 leading-relaxed text-sm">
+          We combine age-old recipes, globally sourced ingredients, and an atmosphere of pure luxury to transport your senses. Indulge in an extraordinary fusion of Indian heritage curries, comforting Chinese classics, and flavorful Continental masterpieces that Jaipur loves and celebrates.
+        </p>
+        <div class="pt-4 flex flex-wrap gap-4 text-xs font-semibold uppercase tracking-widest">
+          <span class="bg-brandMaroon/40 border border-brandMaroon/80 px-4 py-2 rounded-sm text-brandCream">⭐ 4.8 Rating</span>
+          <span class="bg-brandMaroon/40 border border-brandMaroon/80 px-4 py-2 rounded-sm text-brandCream">🍷 Luxury Ambience</span>
+          <span class="bg-brandMaroon/40 border border-brandMaroon/80 px-4 py-2 rounded-sm text-brandCream">🏙️ Mall View</span>
+        </div>
+      </div>
+
+      <!-- Animated Stats Cards Section with 3D Tilt Hover -->
+      <div class="lg:col-span-5 grid grid-cols-2 gap-4 perspective-container">
+        
+        <!-- Stat Card 1 -->
+        <div class="tilt-card glass-card p-6 rounded-lg text-center flex flex-col justify-center items-center h-40 cursor-default border border-brandGold/15" data-tilt>
+          <span class="font-playfair text-4xl font-bold text-brandGold mb-2 counter" data-target="4.8" data-decimals="1">0</span>
+          <span class="font-lato text-xs tracking-widest text-brandCream/60 uppercase">Google Rating</span>
+        </div>
+
+        <!-- Stat Card 2 -->
+        <div class="tilt-card glass-card p-6 rounded-lg text-center flex flex-col justify-center items-center h-40 cursor-default border border-brandGold/15" data-tilt>
+          <div class="flex items-baseline text-brandGold mb-2 font-playfair text-4xl font-bold">
+            <span class="counter" data-target="1788" data-decimals="0">0</span><span>+</span>
+          </div>
+          <span class="font-lato text-xs tracking-widest text-brandCream/60 uppercase">Verified Reviews</span>
+        </div>
+
+        <!-- Stat Card 3 -->
+        <div class="tilt-card glass-card p-6 rounded-lg text-center flex flex-col justify-center items-center h-40 cursor-default border border-brandGold/15" data-tilt>
+          <div class="flex items-baseline text-brandGold mb-2 font-playfair text-4xl font-bold">
+            <span class="counter" data-target="4" data-decimals="0">0</span>
+          </div>
+          <span class="font-lato text-xs tracking-widest text-brandCream/60 uppercase">Cuisine Styles</span>
+        </div>
+
+        <!-- Stat Card 4 -->
+        <div class="tilt-card glass-card p-6 rounded-lg text-center flex flex-col justify-center items-center h-40 cursor-default border border-brandGold/15" data-tilt>
+          <div class="flex items-baseline text-brandGold mb-2 font-playfair text-4xl font-bold">
+            <span class="counter" data-target="3" data-decimals="0">0</span><span>rd</span>
+          </div>
+          <span class="font-lato text-xs tracking-widest text-brandCream/60 uppercase">Floor City Views</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. MENU SECTION ==================== -->
+  <section id="menu" class="relative py-24 px-6 md:px-12 bg-brandCharcoal reveal z-10">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Section Title Header -->
+      <div class="text-center mb-12">
+        <span class="font-cormorant text-lg italic text-brandGold tracking-widest block mb-2">Epicurean Selections</span>
+        <h2 class="font-playfair text-4xl md:text-5xl font-bold tracking-tight">
+          Our <span class="gold-gradient-text">Signature Menu</span>
+        </h2>
+        <div class="w-24 h-[2px] bg-brandGold mx-auto mt-4"></div>
+      </div>
+
+      <!-- Tab Filter Menu Selector -->
+      <div class="flex flex-wrap items-center justify-center gap-2 mb-12 max-w-3xl mx-auto border-b border-brandCream/10 pb-4">
+        <button class="menu-tab-btn active px-5 py-2.5 rounded-full font-lato text-xs tracking-widest uppercase font-bold text-brandGold bg-brandMaroon transition-all duration-300" data-filter="all">All</button>
+        <button class="menu-tab-btn px-5 py-2.5 rounded-full font-lato text-xs tracking-widest uppercase font-bold text-brandCream hover:text-brandGold transition-all duration-300" data-filter="starters">Starters</button>
+        <button class="menu-tab-btn px-5 py-2.5 rounded-full font-lato text-xs tracking-widest uppercase font-bold text-brandCream hover:text-brandGold transition-all duration-300" data-filter="maincourse">Main Course</button>
+        <button class="menu-tab-btn px-5 py-2.5 rounded-full font-lato text-xs tracking-widest uppercase font-bold text-brandCream hover:text-brandGold transition-all duration-300" data-filter="breads">Breads &amp; Rice</button>
+        <button class="menu-tab-btn px-5 py-2.5 rounded-full font-lato text-xs tracking-widest uppercase font-bold text-brandCream hover:text-brandGold transition-all duration-300" data-filter="pizza">Pizza</button>
+        <button class="menu-tab-btn px-5 py-2.5 rounded-full font-lato text-xs tracking-widest uppercase font-bold text-brandCream hover:text-brandGold transition-all duration-300" data-filter="desserts">Desserts</button>
+      </div>
+
+      <!-- Menu Grid Content -->
+      <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Javascript dynamically renders menu here according to colors/glass-cards style -->
+      </div>
+
+      <!-- Full Menu CTA -->
+      <div class="text-center mt-12">
+        <a href="#reservations" class="ripple-btn inline-flex items-center space-x-3 border border-brandGold text-brandGold hover:bg-brandGold hover:text-brandWarmBlack font-lato text-xs tracking-widest uppercase font-bold py-3.5 px-8 rounded-sm transition-all duration-300">
+          <span>See Full Menu &amp; Book Table</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+          </svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 5. EXPERIENCE / GALLERY SECTION ==================== -->
+  <section id="gallery" class="relative py-24 px-6 md:px-12 bg-brandWarmBlack reveal z-10">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Header Titles -->
+      <div class="text-center mb-16">
+        <span class="font-cormorant text-lg italic text-brandGold tracking-widest block mb-2">Exquisite Ambience &amp; Tastes</span>
+        <h2 class="font-playfair text-4xl md:text-5xl font-bold tracking-tight">
+          The <span class="gold-gradient-text">English Rasoi Experience</span>
+        </h2>
+        <div class="w-24 h-[2px] bg-brandGold mx-auto mt-4"></div>
+      </div>
+
+      <!-- 3 Horizontal Feature Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+        
+        <!-- Card 1 -->
+        <div class="glass-card p-8 rounded-lg flex items-start space-x-5 hover:-translate-y-2 hover:border-brandGold/45 transition-all duration-300">
+          <div class="text-4xl">🍽️</div>
+          <div class="space-y-2">
+            <h3 class="font-playfair text-xl font-bold text-brandGold">Multi-Cuisine Mastery</h3>
+            <p class="font-lato text-sm text-brandCream/75">
+              Enjoy a meticulously crafted palette ranging from traditional Indian clay oven kebabs to gourmet Italian and high-fidelity Chinese comfort dishes.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass-card p-8 rounded-lg flex items-start space-x-5 hover:-translate-y-2 hover:border-brandGold/45 transition-all duration-300">
+          <div class="text-4xl">🏙️</div>
+          <div class="space-y-2">
+            <h3 class="font-playfair text-xl font-bold text-brandGold">Panoramic City Views</h3>
+            <p class="font-lato text-sm text-brandCream/75">
+              Perched high on the 3rd floor of Tower A-1 at World Trade Park, our glass windows present breathtaking sights of Jaipur's golden city landscape.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass-card p-8 rounded-lg flex items-start space-x-5 hover:-translate-y-2 hover:border-brandGold/45 transition-all duration-300">
+          <div class="text-4xl">⭐</div>
+          <div class="space-y-2">
+            <h3 class="font-playfair text-xl font-bold text-brandGold">Jaipur's Finest Destination</h3>
+            <p class="font-lato text-sm text-brandCream/75">
+              Rated 4.9 on Tripadvisor, we pride ourselves on elegant decor, premium service, and culinary innovations that turn everyday dinners into lasting events.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Masonry-style gallery grid with shimmer and caption placeholders -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Gallery Item 1 -->
+        <div class="relative group overflow-hidden rounded-lg border border-brandGold/15 aspect-[4/3] cursor-pointer">
+          <!-- Shimmer Placeholder Background -->
+          <div class="absolute inset-0 shimmer-placeholder z-0"></div>
+          <!-- Premium Photo (Unsplash curated Indian fine dining plate) -->
+          <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=800&q=80" 
+               alt="Tandoori Nights" referrerPolicy="no-referrer"
+               class="absolute inset-0 w-full h-full object-cover z-1 group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+          <!-- Overlay Caption on Hover -->
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-2 opacity-80 group-hover:opacity-100 transition-all duration-300 flex flex-col justify-end p-6">
+            <span class="text-brandGold text-xs uppercase tracking-widest font-bold">Indian Specialty</span>
+            <h4 class="font-playfair text-lg font-bold text-brandCream">Tandoori Nights</h4>
+          </div>
+        </div>
+
+        <!-- Gallery Item 2 -->
+        <div class="relative group overflow-hidden rounded-lg border border-brandGold/15 aspect-[4/3] cursor-pointer">
+          <div class="absolute inset-0 shimmer-placeholder z-0"></div>
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" 
+               alt="Chef Specials" referrerPolicy="no-referrer"
+               class="absolute inset-0 w-full h-full object-cover z-1 group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-2 opacity-80 group-hover:opacity-100 transition-all duration-300 flex flex-col justify-end p-6">
+            <span class="text-brandGold text-xs uppercase tracking-widest font-bold">Master Crafts</span>
+            <h4 class="font-playfair text-lg font-bold text-brandCream">Chef Specials</h4>
+          </div>
+        </div>
+
+        <!-- Gallery Item 3 -->
+        <div class="relative group overflow-hidden rounded-lg border border-brandGold/15 aspect-[4/3] cursor-pointer">
+          <div class="absolute inset-0 shimmer-placeholder z-0"></div>
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" 
+               alt="The View" referrerPolicy="no-referrer"
+               class="absolute inset-0 w-full h-full object-cover z-1 group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-2 opacity-80 group-hover:opacity-100 transition-all duration-300 flex flex-col justify-end p-6">
+            <span class="text-brandGold text-xs uppercase tracking-widest font-bold">WTP Ambience</span>
+            <h4 class="font-playfair text-lg font-bold text-brandCream">The View</h4>
+          </div>
+        </div>
+
+        <!-- Gallery Item 4 -->
+        <div class="relative group overflow-hidden rounded-lg border border-brandGold/15 aspect-[4/3] cursor-pointer">
+          <div class="absolute inset-0 shimmer-placeholder z-0"></div>
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80" 
+               alt="Luxury Hospitality" referrerPolicy="no-referrer"
+               class="absolute inset-0 w-full h-full object-cover z-1 group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-2 opacity-80 group-hover:opacity-100 transition-all duration-300 flex flex-col justify-end p-6">
+            <span class="text-brandGold text-xs uppercase tracking-widest font-bold">Premium Dining</span>
+            <h4 class="font-playfair text-lg font-bold text-brandCream">VIP Hospitality</h4>
+          </div>
+        </div>
+
+        <!-- Gallery Item 5 -->
+        <div class="relative group overflow-hidden rounded-lg border border-brandGold/15 aspect-[4/3] cursor-pointer">
+          <div class="absolute inset-0 shimmer-placeholder z-0"></div>
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80" 
+               alt="Gourmet Pizzas" referrerPolicy="no-referrer"
+               class="absolute inset-0 w-full h-full object-cover z-1 group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-2 opacity-80 group-hover:opacity-100 transition-all duration-300 flex flex-col justify-end p-6">
+            <span class="text-brandGold text-xs uppercase tracking-widest font-bold">Artisanal Hearth</span>
+            <h4 class="font-playfair text-lg font-bold text-brandCream">Stone Oven Delights</h4>
+          </div>
+        </div>
+
+        <!-- Gallery Item 6 -->
+        <div class="relative group overflow-hidden rounded-lg border border-brandGold/15 aspect-[4/3] cursor-pointer">
+          <div class="absolute inset-0 shimmer-placeholder z-0"></div>
+          <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=800&q=80" 
+               alt="Gourmet Dessert Craft" referrerPolicy="no-referrer"
+               class="absolute inset-0 w-full h-full object-cover z-1 group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-2 opacity-80 group-hover:opacity-100 transition-all duration-300 flex flex-col justify-end p-6">
+            <span class="text-brandGold text-xs uppercase tracking-widest font-bold">Sweet Masterpieces</span>
+            <h4 class="font-playfair text-lg font-bold text-brandCream">Chef Desserts</h4>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 6. BOOKING / RESERVATION SECTION ==================== -->
+  <section id="reservations" class="relative py-24 px-6 md:px-12 bg-brandCharcoal reveal z-10">
+    <div class="max-w-4xl mx-auto">
+      
+      <!-- Headers -->
+      <div class="text-center mb-12">
+        <span class="font-cormorant text-lg italic text-brandGold tracking-widest block mb-2">Secure Your Dining Table</span>
+        <h2 class="font-playfair text-4xl md:text-5xl font-bold tracking-tight">
+          Reserve <span class="gold-gradient-text">Your Table</span>
+        </h2>
+        <div class="w-24 h-[2px] bg-brandGold mx-auto mt-4"></div>
+      </div>
+
+      <!-- Glass-styled Premium Reservation Form -->
+      <div class="glass-card p-8 md:p-12 rounded-xl shadow-2xl relative border border-brandGold/20">
+        <!-- Accent corner markings -->
+        <div class="absolute top-0 left-0 w-6 h-6 border-t-2 border-l-2 border-brandGold/50 rounded-tl-md"></div>
+        <div class="absolute top-0 right-0 w-6 h-6 border-t-2 border-r-2 border-brandGold/50 rounded-tr-md"></div>
+        <div class="absolute bottom-0 left-0 w-6 h-6 border-b-2 border-l-2 border-brandGold/50 rounded-bl-md"></div>
+        <div class="absolute bottom-0 right-0 w-6 h-6 border-b-2 border-r-2 border-brandGold/50 rounded-br-md"></div>
+
+        <form id="reservation-form" class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <!-- Full Name -->
+            <div class="flex flex-col space-y-1.5">
+              <label for="fullName" class="text-xs uppercase tracking-widest font-bold text-brandCream/80">Full Name</label>
+              <input type="text" id="fullName" required 
+                     class="bg-brandWarmBlack/70 border border-brandGold/20 focus:border-brandGold focus:ring-1 focus:ring-brandGold outline-none rounded-sm px-4 py-3 text-sm text-brandCream placeholder-brandCream/30 transition-all duration-300"
+                     placeholder="Ajay Jangid">
+            </div>
+
+            <!-- Phone Number -->
+            <div class="flex flex-col space-y-1.5">
+              <label for="phoneNumber" class="text-xs uppercase tracking-widest font-bold text-brandCream/80">Phone Number</label>
+              <input type="tel" id="phoneNumber" required 
+                     class="bg-brandWarmBlack/70 border border-brandGold/20 focus:border-brandGold focus:ring-1 focus:ring-brandGold outline-none rounded-sm px-4 py-3 text-sm text-brandCream placeholder-brandCream/30 transition-all duration-300"
+                     placeholder="+91 99299 95722">
+            </div>
+
+            <!-- Email Address -->
+            <div class="flex flex-col space-y-1.5">
+              <label for="emailAddress" class="text-xs uppercase tracking-widest font-bold text-brandCream/80">Email Address</label>
+              <input type="email" id="emailAddress" required 
+                     class="bg-brandWarmBlack/70 border border-brandGold/20 focus:border-brandGold focus:ring-1 focus:ring-brandGold outline-none rounded-sm px-4 py-3 text-sm text-brandCream placeholder-brandCream/30 transition-all duration-300"
+                     placeholder="ajay@example.com">
+            </div>
+
+            <!-- Date of Visit -->
+            <div class="flex flex-col space-y-1.5">
+              <label for="visitDate" class="text-xs uppercase tracking-widest font-bold text-brandCream/80">Date of Visit</label>
+              <input type="date" id="visitDate" required 
+                     class="bg-brandWarmBlack/70 border border-brandGold/20 focus:border-brandGold focus:ring-1 focus:ring-brandGold outline-none rounded-sm px-4 py-3 text-sm text-brandCream transition-all duration-300">
+            </div>
+
+            <!-- Time Slot Selection -->
+            <div class="flex flex-col space-y-1.5">
+              <label for="timeSlot" class="text-xs uppercase tracking-widest font-bold text-brandCream/80">Time Slot</label>
+              <select id="timeSlot" required 
+                      class="bg-brandWarmBlack/70 border border-brandGold/20 focus:border-brandGold focus:ring-1 focus:ring-brandGold outline-none rounded-sm px-4 py-3 text-sm text-brandCream transition-all duration-300">
+                <option value="" disabled selected class="text-brandWarmBlack">Select Slot Time</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="3:00 PM">3:00 PM</option>
+                <option value="4:00 PM">4:00 PM</option>
+                <option value="5:00 PM">5:00 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+                <option value="7:00 PM">7:00 PM</option>
+                <option value="8:00 PM">8:00 PM</option>
+                <option value="9:00 PM">9:00 PM</option>
+                <option value="10:00 PM">10:00 PM</option>
+              </select>
+            </div>
+
+            <!-- Number of Guests -->
+            <div class="flex flex-col space-y-1.5">
+              <label for="guestCount" class="text-xs uppercase tracking-widest font-bold text-brandCream/80">Number of Guests</label>
+              <select id="guestCount" required 
+                      class="bg-brandWarmBlack/70 border border-brandGold/20 focus:border-brandGold focus:ring-1 focus:ring-brandGold outline-none rounded-sm px-4 py-3 text-sm text-brandCream transition-all duration-300">
+                <option value="" disabled selected class="text-brandWarmBlack">Number of Guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8 Guests</option>
+                <option value="9">9 Guests</option>
+                <option value="10">10 Guests</option>
+                <option value="10+ (Private Event)">10+ (Private Event)</option>
+              </select>
+            </div>
+
+          </div>
+
+          <!-- Occasion Dropdown -->
+          <div class="flex flex-col space-y-1.5">
+            <label for="occasion" class="text-xs uppercase tracking-widest font-bold text-brandCream/80">Occasion</label>
+            <select id="occasion" required 
+                    class="bg-brandWarmBlack/70 border border-brandGold/20 focus:border-brandGold focus:ring-1 focus:ring-brandGold outline-none rounded-sm px-4 py-3 text-sm text-brandCream transition-all duration-300">
+              <option value="Regular Dining" selected>Regular Dining</option>
+              <option value="Birthday Celebration">Birthday Celebration</option>
+              <option value="Anniversary">Anniversary</option>
+              <option value="Business Dinner">Business Dinner</option>
+              <option value="Family Gathering">Family Gathering</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+
+          <!-- Special Requests Textarea -->
+          <div class="flex flex-col space-y-1.5">
+            <label for="specialRequests" class="text-xs uppercase tracking-widest font-bold text-brandCream/80">Special Requests / Preferences</label>
+            <textarea id="specialRequests" rows="3" 
+                      class="bg-brandWarmBlack/70 border border-brandGold/20 focus:border-brandGold focus:ring-1 focus:ring-brandGold outline-none rounded-sm px-4 py-3 text-sm text-brandCream placeholder-brandCream/30 transition-all duration-300 resize-none"
+                      placeholder="e.g. Candlelight setup, Window seat with WTP view, food allergies..."></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="ripple-btn w-full bg-brandGold hover:bg-brandGoldLight text-brandWarmBlack font-lato text-xs tracking-widest uppercase font-bold py-4 rounded-sm hover:scale-[1.01] transition-all duration-300 flex justify-center items-center">
+            Confirm Reservation
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 7. TESTIMONIALS SECTION ==================== -->
+  <section id="testimonials" class="relative py-24 px-6 md:px-12 bg-brandWarmBlack overflow-hidden z-10">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Title -->
+      <div class="text-center mb-16">
+        <span class="font-cormorant text-lg italic text-brandGold tracking-widest block mb-2">Guest Reminiscence</span>
+        <h2 class="font-playfair text-4xl md:text-5xl font-bold tracking-tight">
+          What Our <span class="gold-gradient-text">Guests Say</span>
+        </h2>
+        <div class="w-24 h-[2px] bg-brandGold mx-auto mt-4"></div>
+      </div>
+
+      <!-- Testimonial Auto-Scrolling Slider / Carousel -->
+      <div class="relative max-w-4xl mx-auto overflow-hidden">
+        <div id="testimonial-track" class="flex transition-transform duration-1000 ease-in-out" style="transform: translateX(0%);">
+          
+          <!-- Testimonial 1 -->
+          <div class="w-full shrink-0 px-4 md:px-12">
+            <div class="glass-card p-8 md:p-12 rounded-xl text-center relative border border-brandGold/15">
+              <span class="text-brandGold text-2xl tracking-widest block mb-4">★★★★★</span>
+              <p class="font-cormorant text-xl md:text-2xl italic text-brandCream/90 leading-relaxed mb-6">
+                "The Paneer Tikka here is absolutely divine. The ambience is luxurious and the staff is incredibly attentive. A must-visit in Jaipur!"
+              </p>
+              <h4 class="font-playfair font-bold text-brandGold text-lg uppercase tracking-wider">Priya S.</h4>
+              <span class="font-lato text-xs uppercase tracking-widest text-brandCream/40">Verified Local Reviewer | Google</span>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="w-full shrink-0 px-4 md:px-12">
+            <div class="glass-card p-8 md:p-12 rounded-xl text-center relative border border-brandGold/15">
+              <span class="text-brandGold text-2xl tracking-widest block mb-4">★★★★★</span>
+              <p class="font-cormorant text-xl md:text-2xl italic text-brandCream/90 leading-relaxed mb-6">
+                "Breathtaking views from the 3rd floor, even better food. The Butter Chicken and Garlic Naan combo is unbeatable. We'll be back!"
+              </p>
+              <h4 class="font-playfair font-bold text-brandGold text-lg uppercase tracking-wider">Rahul M.</h4>
+              <span class="font-lato text-xs uppercase tracking-widest text-brandCream/40">Gourmet Explorer | Google</span>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="w-full shrink-0 px-4 md:px-12">
+            <div class="glass-card p-8 md:p-12 rounded-xl text-center relative border border-brandGold/15">
+              <span class="text-brandGold text-2xl tracking-widest block mb-4">★★★★★</span>
+              <p class="font-cormorant text-xl md:text-2xl italic text-brandCream/90 leading-relaxed mb-6">
+                "Celebrated our anniversary here and it was perfect. The staff went above and beyond. The Tandoori Chicken was the best I've ever had."
+              </p>
+              <h4 class="font-playfair font-bold text-brandGold text-lg uppercase tracking-wider">Sneha K.</h4>
+              <span class="font-lato text-xs uppercase tracking-widest text-brandCream/40">Special Moments | Tripadvisor</span>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="w-full shrink-0 px-4 md:px-12">
+            <div class="glass-card p-8 md:p-12 rounded-xl text-center relative border border-brandGold/15">
+              <span class="text-brandGold text-2xl tracking-widest block mb-4">★★★★★</span>
+              <p class="font-cormorant text-xl md:text-2xl italic text-brandCream/90 leading-relaxed mb-6">
+                "Crispy corn, Dal Makhani, and the city view — what more can you ask for? English Rasoi never disappoints!"
+              </p>
+              <h4 class="font-playfair font-bold text-brandGold text-lg uppercase tracking-wider">Vikram T.</h4>
+              <span class="font-lato text-xs uppercase tracking-widest text-brandCream/40">Loyal Patron | Google</span>
+            </div>
+          </div>
+
+          <!-- Testimonial 5 -->
+          <div class="w-full shrink-0 px-4 md:px-12">
+            <div class="glass-card p-8 md:p-12 rounded-xl text-center relative border border-brandGold/15">
+              <span class="text-brandGold text-2xl tracking-widest block mb-4">★★★★★</span>
+              <p class="font-cormorant text-xl md:text-2xl italic text-brandCream/90 leading-relaxed mb-6">
+                "Affordable luxury. For ₹1,400 for two, this is the best value fine dining in Jaipur. Highly recommend the Laal Maas!"
+              </p>
+              <h4 class="font-playfair font-bold text-brandGold text-lg uppercase tracking-wider">Ananya R.</h4>
+              <span class="font-lato text-xs uppercase tracking-widest text-brandCream/40">Luxury Nomad | Tripadvisor</span>
+            </div>
+          </div>
+
+          <!-- Testimonial 6 -->
+          <div class="w-full shrink-0 px-4 md:px-12">
+            <div class="glass-card p-8 md:p-12 rounded-xl text-center relative border border-brandGold/15">
+              <span class="text-brandGold text-2xl tracking-widest block mb-4">★★★★★</span>
+              <p class="font-cormorant text-xl md:text-2xl italic text-brandCream/90 leading-relaxed mb-6">
+                "The multi-cuisine menu is impressive. Chinese, Italian, Indian — all executed perfectly. The staff is warm and knowledgeable."
+              </p>
+              <h4 class="font-playfair font-bold text-brandGold text-lg uppercase tracking-wider">Deepak V.</h4>
+              <span class="font-lato text-xs uppercase tracking-widest text-brandCream/40">Gastronome Specialist | Google</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Carousel Indicators / Dot Navigation -->
+        <div class="flex justify-center items-center space-x-2 mt-8">
+          <button class="carousel-dot w-2 h-2 rounded-full bg-brandGold transition-all duration-300" data-slide="0"></button>
+          <button class="carousel-dot w-2 h-2 rounded-full bg-brandCream/30 transition-all duration-300" data-slide="1"></button>
+          <button class="carousel-dot w-2 h-2 rounded-full bg-brandCream/30 transition-all duration-300" data-slide="2"></button>
+          <button class="carousel-dot w-2 h-2 rounded-full bg-brandCream/30 transition-all duration-300" data-slide="3"></button>
+          <button class="carousel-dot w-2 h-2 rounded-full bg-brandCream/30 transition-all duration-300" data-slide="4"></button>
+          <button class="carousel-dot w-2 h-2 rounded-full bg-brandCream/30 transition-all duration-300" data-slide="5"></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 8. CONTACT SECTION ==================== -->
+  <section id="contact" class="relative py-24 px-6 md:px-12 bg-brandCharcoal reveal z-10">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-stretch">
+      
+      <!-- Contact Information Cards -->
+      <div class="space-y-8 flex flex-col justify-between">
+        <div class="space-y-4">
+          <span class="font-cormorant text-lg italic text-brandGold tracking-widest block">Get In Touch</span>
+          <h2 class="font-playfair text-4xl md:text-5xl font-bold tracking-tight">
+            Visit Our <span class="gold-gradient-text">Sanctuary</span>
+          </h2>
+          <div class="w-16 h-[2px] bg-brandGold"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          
+          <!-- Card Address -->
+          <div class="glass-card p-6 rounded-lg flex flex-col justify-between border border-brandGold/15">
+            <div class="text-3xl mb-4">📍</div>
+            <div class="space-y-1.5">
+              <h4 class="font-playfair font-bold text-brandGold text-base uppercase tracking-wider">Address</h4>
+              <p class="font-lato text-xs text-brandCream/70 leading-relaxed">
+                3rd Floor, Tower A-1, South Block, World Trade Park, Malviya Nagar, Jaipur, Rajasthan 302017
+              </p>
+            </div>
+          </div>
+
+          <!-- Card Phone / Reservations -->
+          <div class="glass-card p-6 rounded-lg flex flex-col justify-between border border-brandGold/15">
+            <div class="text-3xl mb-4">📞</div>
+            <div class="space-y-1.5">
+              <h4 class="font-playfair font-bold text-brandGold text-base uppercase tracking-wider">Reservations</h4>
+              <a href="tel:+919929995722" class="font-lato text-sm text-brandCream hover:text-brandGold font-bold transition-all duration-300 block">
+                +91 99299 95722
+              </a>
+              <p class="font-lato text-[10px] text-brandCream/40 uppercase tracking-widest">Calling hours: 10AM - 11PM</p>
+            </div>
+          </div>
+
+          <!-- Card Hours -->
+          <div class="glass-card p-6 rounded-lg flex flex-col justify-between border border-brandGold/15">
+            <div class="text-3xl mb-4">🕐</div>
+            <div class="space-y-1.5">
+              <h4 class="font-playfair font-bold text-brandGold text-base uppercase tracking-wider">Timings</h4>
+              <p class="font-lato text-xs text-brandCream/70">
+                Monday – Sunday <br />
+                11:00 AM – 11:00 PM
+              </p>
+            </div>
+          </div>
+
+          <!-- Card Instagram Social -->
+          <div class="glass-card p-6 rounded-lg flex flex-col justify-between border border-brandGold/15">
+            <div class="text-3xl mb-4">📸</div>
+            <div class="space-y-1.5">
+              <h4 class="font-playfair font-bold text-brandGold text-base uppercase tracking-wider">Instagram</h4>
+              <a href="https://instagram.com/englishrasoi" target="_blank" class="font-lato text-sm text-brandCream hover:text-brandGold font-bold transition-all duration-300 block">
+                @englishrasoi
+              </a>
+              <p class="font-lato text-[10px] text-brandCream/40 uppercase tracking-widest">Tag us to get featured</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="bg-brandMaroon/30 border-l-4 border-brandGold p-5 rounded-r-md">
+          <p class="font-lato text-xs text-brandCream/80 leading-relaxed italic">
+            "We offer complimentary basement parking verification stamps for fine dining guests at World Trade Park Mall. Simply show your meal ticket or booking invoice to our reception team."
+          </p>
+        </div>
+      </div>
+
+      <!-- Google Maps Iframe Container -->
+      <div class="rounded-xl overflow-hidden shadow-2xl relative h-96 lg:h-auto min-h-[350px]">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.3!2d75.7873!3d26.8637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDUxJzQ5LjMiTiA3NcKwNDcnMTQuMyJF!5e0!3m2!1sen!2sin!4v1234567890"
+          style="border-radius: 12px; border: 1px solid rgba(212,160,23,0.4);"
+          class="absolute inset-0 w-full h-full"
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 9. FOOTER + ADMIN PANEL ==================== -->
+  <footer class="relative bg-brandWarmBlack border-t border-brandCream/5 py-16 px-6 md:px-12 z-10 overflow-hidden">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Top Columns Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        
+        <!-- Brand identity -->
+        <div class="space-y-4">
+          <div class="flex items-center space-x-3">
+            <div class="w-8 h-8 rounded-full border border-brandGold flex items-center justify-center bg-brandMaroon/30">
+              <span class="font-playfair font-bold text-brandGold text-sm">ER</span>
+            </div>
+            <span class="font-playfair text-lg font-bold tracking-wider text-brandCream">English Rasoi</span>
+          </div>
+          <p class="font-cormorant text-sm italic text-brandCream/60">
+            "Where Every Bite Tells a Story"
+          </p>
+          <p class="font-lato text-xs text-brandCream/50 leading-relaxed">
+            Jaipur's premier multi-cuisine fine dining address, perched high inside World Trade Park Tower.
+          </p>
+        </div>
+
+        <!-- Column 1: Quick Links -->
+        <div class="space-y-4">
+          <h4 class="font-playfair text-sm font-bold text-brandGold uppercase tracking-widest">Quick Links</h4>
+          <div class="flex flex-col space-y-2.5 font-lato text-xs tracking-wider text-brandCream/70 uppercase">
+            <a href="#home" class="hover:text-brandGold transition-all">Home</a>
+            <a href="#about" class="hover:text-brandGold transition-all">About Our Story</a>
+            <a href="#menu" class="hover:text-brandGold transition-all">Signature Menu</a>
+            <a href="#gallery" class="hover:text-brandGold transition-all">The Experience</a>
+            <a href="#reservations" class="hover:text-brandGold transition-all">Book Table</a>
+          </div>
+        </div>
+
+        <!-- Column 2: Contact -->
+        <div class="space-y-4">
+          <h4 class="font-playfair text-sm font-bold text-brandGold uppercase tracking-widest">Connect</h4>
+          <div class="flex flex-col space-y-2.5 font-lato text-xs text-brandCream/70">
+            <p><strong>Phone:</strong> +91 99299 95722</p>
+            <p><strong>Email:</strong> reservations@englishrasoi.com</p>
+            <p><strong>Loc:</strong> 3rd Floor, Tower A-1, WTP Mall, Jaipur</p>
+          </div>
+        </div>
+
+        <!-- Column 3: Social & Platforms -->
+        <div class="space-y-4">
+          <h4 class="font-playfair text-sm font-bold text-brandGold uppercase tracking-widest">Certifications</h4>
+          <div class="flex flex-col space-y-2 font-lato text-xs text-brandCream/65">
+            <p>⭐ <strong>4.8</strong> on Google Business (1,788+)</p>
+            <p>⭐ <strong>4.9</strong> on Tripadvisor Fine Dining</p>
+            <p>🍽️ Certified Multi-Cuisine Excellence</p>
+          </div>
+          <!-- Tiny social logo bar -->
+          <div class="flex space-x-3 pt-2">
+            <a href="https://instagram.com/englishrasoi" target="_blank" class="w-8 h-8 rounded-full bg-brandMaroon/35 border border-brandGold/30 flex items-center justify-center hover:bg-brandGold hover:text-brandWarmBlack transition-all">
+              📸
+            </a>
+            <a href="https://maps.google.com" target="_blank" class="w-8 h-8 rounded-full bg-brandMaroon/35 border border-brandGold/30 flex items-center justify-center hover:bg-brandGold hover:text-brandWarmBlack transition-all">
+              📍
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="border-t border-brandCream/5 pt-8 flex flex-col sm:flex-row items-center justify-between text-center gap-4">
+        <p class="font-lato text-[11px] text-brandCream/45 uppercase tracking-wider">
+          © 2024 English Rasoi. All Rights Reserved. | Fine Dining, World Trade Park, Jaipur
+        </p>
+        <p class="font-lato text-[11px] text-brandCream/45">
+          Reservation enquiries: <span class="text-brandGold font-bold">+91 99299 95722</span>
+        </p>
+      </div>
+
+      <!-- Hidden Admin Panel Toggle Button/Link -->
+      <div class="mt-8 text-center">
+        <button id="admin-toggle-link" class="text-[9px] uppercase tracking-[0.25em] text-brandCream/20 hover:text-brandGold/55 transition-all duration-300">
+          Staff Login
+        </button>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ==================== BOOKING SUCCESS MODAL OVERLAY ==================== -->
+  <div id="success-modal" class="modal-overlay fixed inset-0 flex items-center justify-center z-50 p-6">
+    <div class="modal-content bg-brandCharcoal/95 border-2 border-brandGold/45 w-full max-w-md p-8 rounded-xl shadow-2xl relative text-center">
+      
+      <!-- Modal Close Button -->
+      <button id="close-success-modal" class="absolute top-4 right-4 text-brandCream/50 hover:text-brandGold text-xl" aria-label="Close">✕</button>
+
+      <!-- Draw Animated SVG Checkmark -->
+      <div class="flex justify-center mb-6">
+        <svg class="w-16 h-16" viewBox="0 0 52 52">
+          <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+          <path class="checkmark-check" d="M14.1 27.2l7.1 7.2 16.7-16.8" fill="none"/>
+        </svg>
+      </div>
+
+      <!-- Headers & Details text -->
+      <h3 class="font-playfair text-2xl font-bold text-brandGold mb-2">Booking Confirmed! 🎉</h3>
+      <p class="font-lato text-xs uppercase tracking-widest text-brandCream/45 mb-6">Reservation registered</p>
+
+      <!-- Summary Card details box -->
+      <div class="bg-brandWarmBlack/80 border border-brandGold/15 rounded-lg p-5 mb-6 text-left space-y-2.5 font-lato text-sm text-brandCream/80">
+        <div><strong>Name:</strong> <span id="summary-name" class="text-brandCream"></span></div>
+        <div><strong>Date &amp; Time:</strong> <span id="summary-datetime" class="text-brandCream"></span></div>
+        <div><strong>Guests:</strong> <span id="summary-guests" class="text-brandCream"></span></div>
+        <div><strong>Occasion:</strong> <span id="summary-occasion" class="text-brandCream"></span></div>
+      </div>
+
+      <!-- Action notice text -->
+      <div class="text-xs text-brandCream/65 space-y-2 mb-6">
+        <p>Our hosting team will call you at <strong id="summary-phone" class="text-brandGold"></strong> within 2 hours to finalize physical table mapping.</p>
+        <p class="text-[10px] uppercase tracking-widest text-brandCream/40">Or Call Reception directly: +91 9929995722</p>
+      </div>
+
+      <button id="btn-modal-close" class="ripple-btn w-full bg-brandGold hover:bg-brandGoldLight text-brandWarmBlack font-lato text-xs tracking-widest uppercase font-bold py-3.5 rounded-sm transition-all duration-300">
+        Wonderful, Thank you
+      </button>
+
+    </div>
+  </div>
+
+
+  <!-- ==================== STAFF LOGIN MODAL OVERLAY ==================== -->
+  <div id="admin-login-modal" class="modal-overlay fixed inset-0 flex items-center justify-center z-50 p-6">
+    <div class="modal-content bg-brandCharcoal/95 border border-brandGold/30 w-full max-w-sm p-8 rounded-lg shadow-2xl relative text-center">
+      
+      <!-- Close Button -->
+      <button id="close-admin-login-modal" class="absolute top-4 right-4 text-brandCream/40 hover:text-brandGold" aria-label="Close">✕</button>
+
+      <span class="text-3xl block mb-2">🔑</span>
+      <h3 class="font-playfair text-xl font-bold text-brandGold mb-6">Staff Access Panel</h3>
+
+      <form id="admin-login-form" class="space-y-4">
+        <div id="login-error-container" class="hidden text-xs text-red-500 font-bold bg-red-950/45 border border-red-950 p-2.5 rounded-sm">
+          Incorrect Password! Try again.
+        </div>
+        <div class="flex flex-col text-left space-y-1">
+          <label for="adminPassword" class="text-[10px] uppercase tracking-widest font-bold text-brandCream/60">Enter Staff Password</label>
+          <input type="password" id="adminPassword" required 
+                 class="bg-brandWarmBlack border border-brandGold/20 focus:border-brandGold focus:ring-1 focus:ring-brandGold outline-none rounded-sm px-4 py-3 text-sm text-brandCream transition-all duration-300 text-center tracking-widest"
+                 placeholder="••••••••••••">
+        </div>
+        <button type="submit" class="ripple-btn w-full bg-brandGold text-brandWarmBlack font-lato text-xs tracking-widest uppercase font-bold py-3 rounded-sm hover:bg-brandGoldLight transition-all">
+          Unlock Dashboard
+        </button>
+      </form>
+
+      <p class="text-[10px] text-brandCream/35 mt-4">Authorized access only. Logins are audited.</p>
+    </div>
+  </div>
+
+
+  <!-- ==================== STAFF DASHBOARD MODAL OVERLAY ==================== -->
+  <div id="admin-dashboard-modal" class="modal-overlay fixed inset-0 flex items-center justify-center z-40 p-4 sm:p-6 overflow-y-auto">
+    <div class="bg-brandWarmBlack border-2 border-brandGold/40 w-full max-w-6xl p-6 sm:p-10 rounded-xl shadow-2xl relative my-8">
+      
+      <!-- Header row -->
+      <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-8 border-b border-brandCream/10 pb-6">
+        <div>
+          <div class="flex items-center space-x-2">
+            <div class="w-3 h-3 rounded-full bg-green-500 animate-pulse"></div>
+            <span class="font-lato text-xs tracking-widest text-brandCream/65 uppercase">Live Database Server Connected</span>
+          </div>
+          <h3 class="font-playfair text-2xl md:text-3xl font-bold text-brandGold">English Rasoi — Administrator</h3>
+        </div>
+        <button id="admin-logout-btn" class="ripple-btn bg-brandMaroon border border-brandMaroon/80 hover:bg-brandMaroon/90 text-brandCream font-lato text-xs tracking-widest uppercase font-bold py-2 px-5 rounded-sm transition-all flex items-center space-x-2">
+          <span>Logout Staff</span>
+          <span>🚪</span>
+        </button>
+      </div>
+
+      <!-- Stats row (4 metric cards) -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+        
+        <!-- Metric 1 -->
+        <div class="bg-brandCharcoal/80 p-5 rounded-lg border border-brandGold/15 text-center">
+          <span class="font-lato text-[10px] tracking-widest uppercase text-brandCream/55">Total Bookings</span>
+          <h4 id="stat-total" class="font-playfair text-3xl font-bold text-brandGold mt-1">0</h4>
+        </div>
+
+        <!-- Metric 2 -->
+        <div class="bg-brandCharcoal/80 p-5 rounded-lg border border-brandGold/15 text-center">
+          <span class="font-lato text-[10px] tracking-widest uppercase text-brandCream/55">Today's Bookings</span>
+          <h4 id="stat-today" class="font-playfair text-3xl font-bold text-brandGold mt-1">0</h4>
+        </div>
+
+        <!-- Metric 3 -->
+        <div class="bg-brandCharcoal/80 p-5 rounded-lg border border-brandGold/15 text-center">
+          <span class="font-lato text-[10px] tracking-widest uppercase text-brandCream/55">This Month</span>
+          <h4 id="stat-month" class="font-playfair text-3xl font-bold text-brandGold mt-1">0</h4>
+        </div>
+
+        <!-- Metric 4 -->
+        <div class="bg-brandCharcoal/80 p-5 rounded-lg border border-brandGold/15 text-center">
+          <span class="font-lato text-[10px] tracking-widest uppercase text-brandCream/55">Top Time Slot</span>
+          <h4 id="stat-popular" class="font-playfair text-lg md:text-xl font-bold text-brandGold mt-2 truncate">N/A</h4>
+        </div>
+
+      </div>
+
+      <!-- Filter Controls Bar -->
+      <div class="bg-brandCharcoal p-5 rounded-lg border border-brandGold/10 mb-6 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+        
+        <!-- Left side: Filters -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 flex-1">
+          <!-- Search input -->
+          <input type="text" id="filter-search" 
+                 class="bg-brandWarmBlack border border-brandGold/15 rounded-sm px-3.5 py-2 text-xs text-brandCream placeholder-brandCream/40 outline-none focus:border-brandGold"
+                 placeholder="Search by name/phone...">
+          
+          <!-- Date Filter picker -->
+          <input type="date" id="filter-date" 
+                 class="bg-brandWarmBlack border border-brandGold/15 rounded-sm px-3.5 py-2 text-xs text-brandCream outline-none focus:border-brandGold">
+
+          <!-- Occasion Select filter -->
+          <select id="filter-occasion" 
+                  class="bg-brandWarmBlack border border-brandGold/15 rounded-sm px-3.5 py-2 text-xs text-brandCream outline-none focus:border-brandGold">
+            <option value="all">All Occasions</option>
+            <option value="Regular Dining">Regular Dining</option>
+            <option value="Birthday Celebration">Birthday Celebration</option>
+            <option value="Anniversary">Anniversary</option>
+            <option value="Business Dinner">Business Dinner</option>
+            <option value="Family Gathering">Family Gathering</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <!-- Right side Actions -->
+        <div class="flex items-center space-x-3 shrink-0">
+          <button id="admin-export-csv" class="ripple-btn bg-brandCream/5 border border-brandGold/15 hover:bg-brandGold hover:text-brandWarmBlack text-brandGold font-lato text-xs tracking-widest uppercase font-bold py-2 px-4 rounded-sm transition-all flex items-center space-x-1.5">
+            <span>💾 Export CSV</span>
+          </button>
+          <button id="admin-clear-bookings" class="ripple-btn border border-red-500/40 text-red-400 hover:bg-red-500 hover:text-brandCream font-lato text-xs tracking-widest uppercase font-bold py-2 px-4 rounded-sm transition-all flex items-center space-x-1.5">
+            <span>🗑️ Clear All</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Scrollable Table Container -->
+      <div class="overflow-x-auto border border-brandGold/10 rounded-lg">
+        <table class="w-full text-left border-collapse font-lato text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-brandCharcoal/90 border-b border-brandGold/15 text-brandGold uppercase tracking-widest font-bold">
+              <th class="p-4 text-center">#</th>
+              <th class="p-4">Guest Details</th>
+              <th class="p-4">Contact Info</th>
+              <th class="p-4 text-center">Date &amp; Slot</th>
+              <th class="p-4 text-center">Guests</th>
+              <th class="p-4">Occasion &amp; Notes</th>
+              <th class="p-4 text-center">Status</th>
+              <th class="p-4 text-right">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="bookings-table-body" class="divide-y divide-brandCream/5 bg-brandCharcoal/30">
+            <!-- Table rows dynamically populated by JS -->
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ==================== VANILLA JAVASCRIPT ==================== -->
+  <script>
+    // ==================== GLOBAL APP STATE & CONSTANTS ====================
+    const MENU_DATA = [
+      { id: 'm1', name: 'Paneer Tikka', category: 'starters', price: 553, image: '🍛', imageUrl: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=600&q=80', notes: 'Char-broiled clay-oven cottage cheese' },
+      { id: 'm2', name: 'Hara Bhara Kebab', category: 'starters', price: 475, image: '🍢', imageUrl: 'https://images.unsplash.com/photo-1593001874117-1f9dbd529e2f?auto=format&fit=crop&w=600&q=80', notes: 'Minced greens & spice infused patties' },
+      { id: 'm3', name: 'Chicken Lolipop', category: 'starters', price: 605, image: '🍗', imageUrl: 'https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format&fit=crop&w=600&q=80', notes: 'Indo-Chinese style crisp coated wings' },
+      { id: 'm4', name: 'Veg Spring Roll', category: 'starters', price: 449, image: '🥟', imageUrl: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80', notes: 'Golden paper-crepe rolled crispy veggies' },
+      { id: 'm5', name: 'Fish Finger', category: 'starters', price: 760, image: '🐟', imageUrl: 'https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=600&q=80', notes: 'Gourmet breaded fish with house dip' },
+      { id: 'm6', name: 'Tandoori Veg Guldasta', category: 'starters', price: 1235, image: '🥗', imageUrl: 'https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=600&q=80', notes: 'Exquisite clay oven roasted mixed platter' },
+
+      { id: 'm7', name: 'Tandoori Chicken', category: 'maincourse', price: 489, image: '🍖', imageUrl: 'https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=600&q=80', notes: 'Heritage clay-fired chicken half' },
+      { id: 'm8', name: 'Punjabi Style Chilli Chicken', category: 'maincourse', price: 579, image: '🌶️', imageUrl: 'https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=600&q=80', notes: 'Rich ginger-capsicum spiced gourmet stir' },
+      { id: 'm9', name: 'Dal Makhani', category: 'maincourse', price: 449, image: '🍲', imageUrl: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80', notes: 'Overnight slow simmered buttery black lentils' },
+      { id: 'm10', name: 'Kadai Chicken', category: 'maincourse', price: 'Market Price', image: '🥘', imageUrl: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=600&q=80', notes: 'Wok-stirred aromatic bell pepper gravy' },
+      { id: 'm11', name: 'Prawns Curry & Laal Maas', category: 'maincourse', price: 'Market Price', image: '🦞', imageUrl: 'https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=600&q=80', notes: 'Jaipur classic spicy mutton and prawn stew' },
+
+      { id: 'm12', name: 'Garlic Naan', category: 'breads', price: 145, image: '🫓', imageUrl: 'https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=600&q=80', notes: 'Clay oven hearth flatbread with coriander butter' },
+      { id: 'm13', name: 'Chicken Garlic Noodles', category: 'breads', price: 'Market Price', image: '🍜', imageUrl: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80', notes: 'Pan wok noodles in deep garlic sauce' },
+
+      { id: 'm14', name: 'Margherita Pizza', category: 'pizza', price: 460, image: '🍕', imageUrl: 'https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=600&q=80', notes: 'Artisanal stone hearth marinara, basil & fresh cheese' },
+
+      { id: 'm15', name: 'Gulab Jamun', category: 'desserts', price: 325, image: '🍨', imageUrl: 'https://images.unsplash.com/photo-1601303589007-87cbd3e06183?auto=format&fit=crop&w=600&q=80', notes: 'Warm reduced-milk dumplings in rose syrup' }
+    ];
+
+    const BOOKING_STORAGE_KEY = 'englishRasoi_bookings';
+
+    // Seed dummy bookings if none exist
+    function initSeedBookings() {
+      if (!localStorage.getItem(BOOKING_STORAGE_KEY)) {
+        const seedData = [
+          {
+            id: 'b_seed1',
+            name: 'Vikram Thakur',
+            phone: '9829012345',
+            email: 'vikram@example.com',
+            date: '2026-06-30',
+            time: '8:00 PM',
+            guests: '4',
+            occasion: 'Anniversary',
+            requests: 'Prefer a window side table with World Trade Park city view.',
+            status: 'Confirmed',
+            timestamp: Date.now() - 86400000
+          },
+          {
+            id: 'b_seed2',
+            name: 'Sneha Kapoor',
+            phone: '9929004561',
+            email: 'sneha.k@example.com',
+            date: '2026-07-02',
+            time: '7:00 PM',
+            guests: '6',
+            occasion: 'Birthday Celebration',
+            requests: 'Bringing cake. Need candle arrangements.',
+            status: 'Pending',
+            timestamp: Date.now() - 10000000
+          }
+        ];
+        localStorage.setItem(BOOKING_STORAGE_KEY, JSON.stringify(seedData));
+      }
+    }
+
+    // Retrieve bookings from local storage
+    function getBookings() {
+      return JSON.parse(localStorage.getItem(BOOKING_STORAGE_KEY)) || [];
+    }
+
+    // Save bookings array to local storage
+    function saveBookings(bookingsArray) {
+      localStorage.setItem(BOOKING_STORAGE_KEY, JSON.stringify(bookingsArray));
+    }
+
+
+    // ==================== DOM INSTANTATION & ONLOAD ====================
+    window.addEventListener('DOMContentLoaded', () => {
+      initSeedBookings();
+      renderMenu('all');
+      initTypewriter();
+      initStickyNavbar();
+      initHero3DParallax();
+      initMobileMenu();
+      initScrollReveal();
+      initTiltEffect();
+      initCounterAnimation();
+      initTestimonialCarousel();
+      initBookingForm();
+      initAdminPanel();
+      initRippleButtons();
+    });
+
+
+    // ==================== STICKY NAVBAR SCROLL ACTION ====================
+    function initStickyNavbar() {
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add('bg-brandWarmBlack/90', 'backdrop-blur-xl', 'py-4.5', 'border-b', 'border-brandGold/15', 'shadow-xl');
+          navbar.classList.remove('py-5');
+        } else {
+          navbar.classList.remove('bg-brandWarmBlack/90', 'backdrop-blur-xl', 'py-4.5', 'border-b', 'border-brandGold/15', 'shadow-xl');
+          navbar.classList.add('py-5');
+        }
+      });
+    }
+
+
+    // ==================== INTERACTIVE HERO 3D PARALLAX EFFECT ====================
+    function initHero3DParallax() {
+      const hero = document.getElementById('home');
+      const card1 = document.getElementById('hero-card-1');
+      const card2 = document.getElementById('hero-card-2');
+      const card3 = document.getElementById('hero-card-3');
+      const particles = document.querySelectorAll('[data-parallax-depth]');
+
+      if (!hero) return;
+
+      let requestValue = null;
+
+      function updateParallax(e) {
+        const rect = hero.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        // Normalized mouse values (-1 to 1)
+        const percentX = (x - rect.width / 2) / (rect.width / 2);
+        const percentY = (y - rect.height / 2) / (rect.height / 2);
+
+        // Update cards with custom 3D translations and rotations
+        if (card1) {
+          card1.style.transition = 'transform 0.1s ease-out';
+          card1.style.transform = `translate3d(calc(-28% + ${percentX * 22}px), calc(-15% + ${percentY * 22}px), 50px) rotateY(${-18 + percentX * 12}deg) rotateX(${12 - percentY * 12}deg)`;
+        }
+
+        if (card2) {
+          card2.style.transition = 'transform 0.1s ease-out';
+          card2.style.transform = `translate3d(calc(28% + ${percentX * -18}px), calc(15% + ${percentY * -18}px), -40px) rotateY(${18 + percentX * 12}deg) rotateX(${-8 - percentY * 12}deg)`;
+        }
+
+        if (card3) {
+          card3.style.transition = 'transform 0.1s ease-out';
+          card3.style.transform = `translate3d(${percentX * 32}px, calc(5% + ${percentY * 32}px), 110px) rotateY(${percentX * 15}deg) rotateX(${-percentY * 15}deg)`;
+        }
+
+        // Update background floating particles
+        particles.forEach(p => {
+          const depth = parseFloat(p.getAttribute('data-parallax-depth')) || 20;
+          const moveX = percentX * depth;
+          const moveY = percentY * depth;
+          p.style.transition = 'transform 0.1s ease-out';
+          p.style.transform = `translate3d(${moveX}px, ${moveY}px, 0) rotate(${moveX * 0.1}deg)`;
+        });
+      }
+
+      function resetParallax() {
+        // Smoothly return elements to their original resting state
+        if (card1) {
+          card1.style.transition = 'transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
+          card1.style.transform = 'translate3d(-28%, -15%, 50px) rotateY(-18deg) rotateX(12deg)';
+        }
+        if (card2) {
+          card2.style.transition = 'transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
+          card2.style.transform = 'translate3d(28%, 15%, -40px) rotateY(18deg) rotateX(-8deg)';
+        }
+        if (card3) {
+          card3.style.transition = 'transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
+          card3.style.transform = 'translate3d(0%, 5%, 110px) rotateY(0deg) rotateX(0deg)';
+        }
+        particles.forEach(p => {
+          p.style.transition = 'transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
+          p.style.transform = 'translate3d(0, 0, 0) rotate(0deg)';
+        });
+      }
+
+      hero.addEventListener('mousemove', (e) => {
+        if (requestValue) {
+          cancelAnimationFrame(requestValue);
+        }
+        requestValue = requestAnimationFrame(() => updateParallax(e));
+      });
+
+      hero.addEventListener('mouseleave', () => {
+        if (requestValue) {
+          cancelAnimationFrame(requestValue);
+        }
+        resetParallax();
+      });
+    }
+
+
+    // ==================== MOBILE MENU DRAWER ====================
+    function initMobileMenu() {
+      const btn = document.getElementById('mobile-menu-btn');
+      const drawer = document.getElementById('mobile-drawer');
+      const links = document.querySelectorAll('.mobile-nav-link');
+      const bar1 = document.getElementById('bar1');
+      const bar2 = document.getElementById('bar2');
+      const bar3 = document.getElementById('bar3');
+
+      let isOpen = false;
+
+      function toggleMenu() {
+        isOpen = !isOpen;
+        if (isOpen) {
+          drawer.classList.add('opacity-100', 'pointer-events-auto', 'transform', 'translate-y-0');
+          drawer.classList.remove('opacity-0', 'pointer-events-none', '-translate-y-10');
+          bar1.classList.add('rotate-45', 'translate-y-[6px]');
+          bar2.classList.add('opacity-0');
+          bar3.classList.add('-rotate-45', '-translate-y-[6px]');
+        } else {
+          drawer.classList.remove('opacity-100', 'pointer-events-auto', 'transform', 'translate-y-0');
+          drawer.classList.add('opacity-0', 'pointer-events-none', '-translate-y-10');
+          bar1.classList.remove('rotate-45', 'translate-y-[6px]');
+          bar2.classList.remove('opacity-0');
+          bar3.classList.remove('-rotate-45', '-translate-y-[6px]');
+        }
+      }
+
+      btn.addEventListener('click', toggleMenu);
+      links.forEach(link => {
+        link.addEventListener('click', () => {
+          if (isOpen) toggleMenu();
+        });
+      });
+    }
+
+
+    // ==================== TYPEWRITER TEXT EFFECT ====================
+    function initTypewriter() {
+      const target = document.getElementById('typewriter-tagline');
+      const txt = '"Where Every Bite Tells a Story"';
+      let index = 0;
+      let isDeleting = false;
+
+      function type() {
+        if (!target) return;
+        if (!isDeleting) {
+          target.textContent = txt.substring(0, index + 1);
+          index++;
+          if (index === txt.length) {
+            // Pause at completion
+            setTimeout(() => { isDeleting = true; type(); }, 3500);
+          } else {
+            setTimeout(type, 110);
+          }
+        } else {
+          target.textContent = txt.substring(0, index - 1);
+          index--;
+          if (index === 0) {
+            isDeleting = false;
+            // Pause before restarting
+            setTimeout(type, 1000);
+          } else {
+            setTimeout(type, 60);
+          }
+        }
+      }
+      type();
+    }
+
+
+    // ==================== RIPPLE CLICKS EFFECT ====================
+    function initRippleButtons() {
+      document.body.addEventListener('click', (e) => {
+        const btn = e.target.closest('.ripple-btn');
+        if (!btn) return;
+        
+        const circle = document.createElement('span');
+        const diameter = Math.max(btn.clientWidth, btn.clientHeight);
+        const radius = diameter / 2;
+        
+        const rect = btn.getBoundingClientRect();
+        circle.style.width = circle.style.height = `${diameter}px`;
+        circle.style.left = `${e.clientX - rect.left - radius}px`;
+        circle.style.top = `${e.clientY - rect.top - radius}px`;
+        circle.classList.add('ripple');
+        
+        const existingRipple = btn.querySelector('.ripple');
+        if (existingRipple) {
+          existingRipple.remove();
+        }
+        
+        btn.appendChild(circle);
+      });
+    }
+
+
+    // ==================== SCROLL INTERSECTION OBSERVATION ====================
+    function initScrollReveal() {
+      const elements = document.querySelectorAll('.reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+          }
+        });
+      }, {
+        threshold: 0.15,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      elements.forEach(el => observer.observe(el));
+    }
+
+
+    // ==================== 3D TILT EFFECT FOR CARDS ====================
+    function initTiltEffect() {
+      const cards = document.querySelectorAll('[data-tilt]');
+      
+      cards.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left; // x position inside element
+          const y = e.clientY - rect.top;  // y position inside element
+          
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+          
+          const percentX = (x - centerX) / centerX; // value between -1 and 1
+          const percentY = (y - centerY) / centerY; // value between -1 and 1
+          
+          const maxTilt = 12; // max tilt angle in degrees
+          
+          const rotateX = (-percentY * maxTilt).toFixed(2);
+          const rotateY = (percentX * maxTilt).toFixed(2);
+          
+          card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+          card.style.boxShadow = `0 15px 35px rgba(214, 160, 23, 0.2), ${-percentX * 5}px ${-percentY * 5}px 0px rgba(107, 26, 26, 0.4)`;
+        });
+        
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = `rotateX(0deg) rotateY(0deg) scale(1)`;
+          card.style.boxShadow = 'none';
+        });
+      });
+    }
+
+
+    // ==================== NUMERICAL COUNTERS ANIMATION ====================
+    function initCounterAnimation() {
+      const counters = document.querySelectorAll('.counter');
+      
+      const countUp = (counter) => {
+        const target = parseFloat(counter.getAttribute('data-target'));
+        const decimals = parseInt(counter.getAttribute('data-decimals')) || 0;
+        const speed = 200; // lower is faster
+        const increment = target / speed;
+        
+        let count = 0;
+        
+        const updateCount = () => {
+          count += increment;
+          if (count < target) {
+            counter.textContent = count.toFixed(decimals);
+            setTimeout(updateCount, 10);
+          } else {
+            counter.textContent = target.toFixed(decimals);
+          }
+        };
+        updateCount();
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            countUp(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      counters.forEach(counter => observer.observe(counter));
+    }
+
+
+    // ==================== SIGNATURE MENU RENDERING ====================
+    function renderMenu(filterCategory) {
+      const grid = document.getElementById('menu-grid');
+      if (!grid) return;
+
+      grid.innerHTML = '';
+      
+      const filtered = MENU_DATA.filter(item => filterCategory === 'all' || item.category === filterCategory);
+      
+      filtered.forEach((item, index) => {
+        const priceDisplay = typeof item.price === 'number' ? `₹${item.price}` : item.price;
+        const iconUnicode = item.image;
+
+        const card = document.createElement('div');
+        card.className = `glass-card overflow-hidden rounded-xl flex flex-col justify-between h-[360px] transition-all duration-300 relative group border border-brandGold/15 hover:border-brandGold/45 hover:-translate-y-2 hover:shadow-[0_12px_24px_rgba(212,160,23,0.18)] cursor-default`;
+        card.style.animationDelay = `${index * 0.05}s`;
+        
+        card.innerHTML = `
+          <!-- Image Section -->
+          <div class="h-44 w-full overflow-hidden relative border-b border-brandGold/10">
+            <div class="absolute inset-0 shimmer-placeholder z-0"></div>
+            <img src="${item.imageUrl}" alt="${item.name}" referrerPolicy="no-referrer" 
+                 class="absolute inset-0 w-full h-full object-cover z-10 group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100"
+                 onload="this.previousElementSibling.style.display='none'">
+            
+            <!-- Category Tag Header with icon -->
+            <span class="absolute top-3 left-3 z-20 text-[10px] uppercase tracking-widest font-bold text-brandGold bg-brandCharcoal/85 backdrop-blur-md border border-brandGold/30 px-2.5 py-1 rounded-full flex items-center space-x-1 shadow-md">
+              <span class="text-xs">${iconUnicode}</span>
+              <span>${item.category === 'maincourse' ? 'Main' : item.category}</span>
+            </span>
+            <div class="absolute top-3 right-3 z-20 w-2.5 h-2.5 rounded-full bg-brandGold opacity-50 group-hover:opacity-100 group-hover:scale-110 transition-all duration-300 shadow-lg"></div>
+          </div>
+          
+          <!-- Content Section -->
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <!-- Dish Name -->
+              <h3 class="font-playfair text-lg font-bold tracking-tight text-brandCream mb-1 group-hover:text-brandGold transition-colors duration-300">
+                ${item.name}
+              </h3>
+              
+              <!-- Dish description -->
+              <p class="font-lato text-xs text-brandCream/65 line-clamp-2 leading-relaxed">
+                ${item.notes}
+              </p>
+            </div>
+            
+            <!-- Price Tag Bottom Row -->
+            <div class="flex items-center justify-between border-t border-brandCream/5 pt-3 mt-3">
+              <span class="font-playfair text-base font-extrabold text-brandGold">
+                ${priceDisplay}
+              </span>
+              <span class="text-[9px] uppercase tracking-widest text-brandCream/40 font-bold group-hover:text-brandGold/75 transition-colors duration-300 flex items-center space-x-1">
+                <span>Signature</span>
+                <span>✧</span>
+              </span>
+            </div>
+          </div>
+        `;
+
+        grid.appendChild(card);
+      });
+    }
+
+    // Tab buttons event listeners
+    document.querySelectorAll('.menu-tab-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        document.querySelectorAll('.menu-tab-btn').forEach(b => {
+          b.classList.remove('active', 'text-brandGold', 'bg-brandMaroon');
+          b.classList.add('text-brandCream');
+        });
+        
+        btn.classList.add('active', 'text-brandGold', 'bg-brandMaroon');
+        btn.classList.remove('text-brandCream');
+        
+        const filter = btn.getAttribute('data-filter');
+        renderMenu(filter);
+      });
+    });
+
+
+    // ==================== TESTIMONIAL CAROUSEL SLIDER ====================
+    let currentSlide = 0;
+    const totalSlides = 6;
+    let autoPlayInterval;
+
+    function initTestimonialCarousel() {
+      const track = document.getElementById('testimonial-track');
+      const dots = document.querySelectorAll('.carousel-dot');
+
+      function goToSlide(idx) {
+        currentSlide = idx;
+        if (track) {
+          track.style.transform = `translateX(-${currentSlide * 100}%)`;
+        }
+        
+        // Update Dots styling
+        dots.forEach((dot, dIdx) => {
+          if (dIdx === currentSlide) {
+            dot.classList.add('bg-brandGold', 'w-4');
+            dot.classList.remove('bg-brandCream/30', 'w-2');
+          } else {
+            dot.classList.add('bg-brandCream/30', 'w-2');
+            dot.classList.remove('bg-brandGold', 'w-4');
+          }
+        });
+      }
+
+      function startAutoPlay() {
+        stopAutoPlay();
+        autoPlayInterval = setInterval(() => {
+          let next = (currentSlide + 1) % totalSlides;
+          goToSlide(next);
+        }, 4000);
+      }
+
+      function stopAutoPlay() {
+        if (autoPlayInterval) clearInterval(autoPlayInterval);
+      }
+
+      dots.forEach(dot => {
+        dot.addEventListener('click', (e) => {
+          const slideIdx = parseInt(dot.getAttribute('data-slide'));
+          goToSlide(slideIdx);
+          startAutoPlay(); // Restart timer
+        });
+      });
+
+      // Mouse interactive gestures to halt autoplay
+      const trackContainer = document.getElementById('testimonials');
+      if (trackContainer) {
+        trackContainer.addEventListener('mouseenter', stopAutoPlay);
+        trackContainer.addEventListener('mouseleave', startAutoPlay);
+      }
+
+      goToSlide(0);
+      startAutoPlay();
+    }
+
+
+    // ==================== RESERVATION FORM HANDLING ====================
+    function initBookingForm() {
+      const form = document.getElementById('reservation-form');
+      const dateInput = document.getElementById('visitDate');
+      
+      if (!form) return;
+
+      // Restrict date input to min: today
+      const todayString = new Date().toISOString().split('T')[0];
+      dateInput.min = todayString;
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        // Extra client-side fields validation
+        const name = document.getElementById('fullName').value.trim();
+        const phone = document.getElementById('phoneNumber').value.trim();
+        const email = document.getElementById('emailAddress').value.trim();
+        const date = document.getElementById('visitDate').value;
+        const time = document.getElementById('timeSlot').value;
+        const guests = document.getElementById('guestCount').value;
+        const occasion = document.getElementById('occasion').value;
+        const requests = document.getElementById('specialRequests').value.trim();
+
+        if (!name || !phone || !email || !date || !time || !guests) {
+          alert('Please fully specify all mandatory details before booking.');
+          return;
+        }
+
+        const newBooking = {
+          id: 'b_' + Date.now(),
+          name,
+          phone,
+          email,
+          date,
+          time,
+          guests,
+          occasion,
+          requests,
+          status: 'Pending',
+          timestamp: Date.now()
+        };
+
+        // Insert to array in local storage
+        const currentList = getBookings();
+        currentList.push(newBooking);
+        saveBookings(currentList);
+
+        // Show Beautiful success modal with summaries
+        document.getElementById('summary-name').textContent = name;
+        document.getElementById('summary-datetime').textContent = `${date} at ${time}`;
+        document.getElementById('summary-guests').textContent = `${guests} Guest(s)`;
+        document.getElementById('summary-occasion').textContent = occasion;
+        document.getElementById('summary-phone').textContent = phone;
+
+        // Open Success Overlay modal
+        const modal = document.getElementById('success-modal');
+        modal.classList.add('active');
+
+        // Reset reservation form inputs
+        form.reset();
+        
+        // Re-render admin dashboard table if open
+        refreshAdminDashboard();
+      });
+
+      // Close modal events
+      document.getElementById('close-success-modal').addEventListener('click', closeSuccessModal);
+      document.getElementById('btn-modal-close').addEventListener('click', closeSuccessModal);
+      
+      function closeSuccessModal() {
+        document.getElementById('success-modal').classList.remove('active');
+      }
+    }
+
+
+    // ==================== ADMIN PANEL / STAFF PORTAL ====================
+    let isLoggedIntoAdmin = false;
+
+    function initAdminPanel() {
+      const staffLink = document.getElementById('admin-toggle-link');
+      const loginModal = document.getElementById('admin-login-modal');
+      const closeLoginBtn = document.getElementById('close-admin-login-modal');
+      const loginForm = document.getElementById('admin-login-form');
+      const errorContainer = document.getElementById('login-error-container');
+      const passwordField = document.getElementById('adminPassword');
+      
+      const dashboardModal = document.getElementById('admin-dashboard-modal');
+      const logoutBtn = document.getElementById('admin-logout-btn');
+
+      // Filter Inputs DOM
+      const searchFilter = document.getElementById('filter-search');
+      const dateFilter = document.getElementById('filter-date');
+      const occasionFilter = document.getElementById('filter-occasion');
+
+      // Clear all & export
+      const clearAllBtn = document.getElementById('admin-clear-bookings');
+      const exportCSVBtn = document.getElementById('admin-export-csv');
+
+      staffLink.addEventListener('click', () => {
+        if (isLoggedIntoAdmin) {
+          showAdminDashboard();
+        } else {
+          loginModal.classList.add('active');
+          passwordField.value = '';
+          passwordField.focus();
+          errorContainer.classList.add('hidden');
+        }
+      });
+
+      closeLoginBtn.addEventListener('click', () => {
+        loginModal.classList.remove('active');
+      });
+
+      // Handle Password Submit authentication
+      loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const pwdInput = passwordField.value.trim();
+        
+        if (pwdInput === 'ER@Admin2024') {
+          isLoggedIntoAdmin = true;
+          loginModal.classList.remove('active');
+          errorContainer.classList.add('hidden');
+          showAdminDashboard();
+        } else {
+          // Play shake error
+          loginForm.classList.add('shake-error');
+          errorContainer.classList.remove('hidden');
+          setTimeout(() => {
+            loginForm.classList.remove('shake-error');
+          }, 600);
+        }
+      });
+
+      // Logout Function
+      logoutBtn.addEventListener('click', () => {
+        isLoggedIntoAdmin = false;
+        dashboardModal.classList.remove('active');
+      });
+
+      // Filter events
+      searchFilter.addEventListener('input', refreshAdminDashboard);
+      dateFilter.addEventListener('change', refreshAdminDashboard);
+      occasionFilter.addEventListener('change', refreshAdminDashboard);
+
+      // Export CSV event
+      exportCSVBtn.addEventListener('click', exportBookingsCSV);
+
+      // Clear all event
+      clearAllBtn.addEventListener('click', () => {
+        const confirmClear = confirm('Are you sure you want to permanently clear all booking data from localStorage? This action cannot be undone.');
+        if (confirmClear) {
+          saveBookings([]);
+          refreshAdminDashboard();
+        }
+      });
+    }
+
+    function showAdminDashboard() {
+      const dashboardModal = document.getElementById('admin-dashboard-modal');
+      dashboardModal.classList.add('active');
+      refreshAdminDashboard();
+    }
+
+    // Compute admin statistical metric cards
+    function calculateDashboardMetrics() {
+      const list = getBookings();
+      const todayStr = new Date().toISOString().split('T')[0];
+      const currentMonthStr = todayStr.substring(0, 7); // e.g. "2026-06"
+
+      let todayCount = 0;
+      let monthCount = 0;
+      const slotCounts = {};
+
+      list.forEach(bk => {
+        // Count today's
+        if (bk.date === todayStr) {
+          todayCount++;
+        }
+        // Count monthly
+        if (bk.date && bk.date.startsWith(currentMonthStr)) {
+          monthCount++;
+        }
+        // Slot popularity
+        if (bk.time) {
+          slotCounts[bk.time] = (slotCounts[bk.time] || 0) + 1;
+        }
+      });
+
+      // Identify most popular slot
+      let topSlot = 'N/A';
+      let maxCount = 0;
+      Object.entries(slotCounts).forEach(([slot, cnt]) => {
+        if (cnt > maxCount) {
+          maxCount = cnt;
+          topSlot = slot;
+        }
+      });
+
+      if (maxCount > 0) {
+        topSlot = `${topSlot} (${maxCount})`;
+      }
+
+      // Populate text values to UI cards
+      document.getElementById('stat-total').textContent = list.length;
+      document.getElementById('stat-today').textContent = todayCount;
+      document.getElementById('stat-month').textContent = monthCount;
+      document.getElementById('stat-popular').textContent = topSlot;
+    }
+
+    // Refresh and filter tables
+    function refreshAdminDashboard() {
+      // Re-calculate statistics cards
+      calculateDashboardMetrics();
+
+      const tbody = document.getElementById('bookings-table-body');
+      if (!tbody) return;
+
+      tbody.innerHTML = '';
+
+      // Get values from filter elements
+      const query = document.getElementById('filter-search').value.toLowerCase().trim();
+      const dateVal = document.getElementById('filter-date').value;
+      const occasionVal = document.getElementById('filter-occasion').value;
+
+      let list = getBookings();
+
+      // Sort bookings chronologically (newest dates or bookings first)
+      list.sort((a, b) => b.timestamp - a.timestamp);
+
+      // Apply Filters
+      list = list.filter(bk => {
+        // Search filter matching name or phone
+        const matchesQuery = !query || 
+                             bk.name.toLowerCase().includes(query) || 
+                             bk.phone.toLowerCase().includes(query) ||
+                             bk.email.toLowerCase().includes(query);
+        
+        // Date picker filter match
+        const matchesDate = !dateVal || bk.date === dateVal;
+
+        // Occasion dropdown selector match
+        const matchesOccasion = occasionVal === 'all' || bk.occasion === occasionVal;
+
+        return matchesQuery && matchesDate && matchesOccasion;
+      });
+
+      if (list.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="8" class="p-8 text-center text-brandCream/40 font-lato italic">
+              No matching reservations found. Bookings will appear here after guests submit the reservation form.
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      list.forEach((bk, index) => {
+        const tr = document.createElement('tr');
+        tr.className = `border-b border-brandCream/5 hover:bg-brandCream/5 transition-colors duration-200`;
+
+        // Define status color classes
+        let badgeStyle = '';
+        if (bk.status === 'Confirmed') {
+          badgeStyle = 'bg-green-950/60 border border-green-500 text-green-400';
+        } else if (bk.status === 'Cancelled') {
+          badgeStyle = 'bg-red-950/60 border border-red-500 text-red-400';
+        } else {
+          badgeStyle = 'bg-yellow-950/60 border border-yellow-500 text-yellow-400';
+        }
+
+        tr.innerHTML = `
+          <td class="p-4 text-center font-bold text-brandCream/40">${index + 1}</td>
+          <td class="p-4">
+            <div class="font-playfair font-bold text-brandGold">${bk.name}</div>
+            <div class="text-[11px] text-brandCream/50">ID: ${bk.id}</div>
+          </td>
+          <td class="p-4">
+            <div class="font-bold">${bk.phone}</div>
+            <div class="text-[11px] text-brandCream/50 underline">${bk.email}</div>
+          </td>
+          <td class="p-4 text-center">
+            <div class="font-bold text-brandGold">${bk.date}</div>
+            <div class="text-xs text-brandCream/60">${bk.time}</div>
+          </td>
+          <td class="p-4 text-center font-bold text-brandCream">${bk.guests}</td>
+          <td class="p-4 max-w-xs">
+            <span class="inline-block text-[10px] uppercase tracking-widest font-bold bg-brandCream/10 px-2 py-0.5 rounded-sm mb-1">${bk.occasion}</span>
+            <p class="text-xs text-brandCream/70 italic line-clamp-2">${bk.requests || 'No custom requests.'}</p>
+          </td>
+          <td class="p-4 text-center">
+            <span class="inline-block px-2.5 py-1 rounded-full text-xs font-bold tracking-wide uppercase ${badgeStyle}">
+              ${bk.status}
+            </span>
+          </td>
+          <td class="p-4 text-right space-y-1 sm:space-y-0 sm:space-x-1.5 whitespace-nowrap">
+            <button onclick="setBookingStatus('${bk.id}', 'Confirmed')" class="px-2 py-1 bg-green-950 border border-green-500 text-green-400 rounded-md hover:bg-green-500 hover:text-brandWarmBlack text-xs transition-all">✓ Confirm</button>
+            <button onclick="setBookingStatus('${bk.id}', 'Cancelled')" class="px-2 py-1 bg-red-950 border border-red-500 text-red-400 rounded-md hover:bg-red-500 hover:text-brandCream text-xs transition-all">✗ Cancel</button>
+            <button onclick="deleteBooking('${bk.id}')" class="px-2 py-1 bg-brandCharcoal hover:bg-red-600 hover:text-brandCream rounded-md text-xs transition-all border border-brandCream/10">🗑 Delete</button>
+          </td>
+        `;
+
+        tbody.appendChild(tr);
+      });
+    }
+
+    // Set Booking Status Confirm/Cancel Action (bound to global window context for table onclicks)
+    window.setBookingStatus = function(bookingId, newStatus) {
+      let bookings = getBookings();
+      bookings = bookings.map(bk => {
+        if (bk.id === bookingId) {
+          return { ...bk, status: newStatus };
+        }
+        return bk;
+      });
+      saveBookings(bookings);
+      refreshAdminDashboard();
+    };
+
+    // Delete Booking Row Action
+    window.deleteBooking = function(bookingId) {
+      const confirmDelete = confirm('Are you sure you want to delete this reservation entry?');
+      if (confirmDelete) {
+        let bookings = getBookings();
+        bookings = bookings.filter(bk => bk.id !== bookingId);
+        saveBookings(bookings);
+        refreshAdminDashboard();
+      }
+    };
+
+    // Export bookings array to raw CSV file
+    function exportBookingsCSV() {
+      const bookings = getBookings();
+      if (bookings.length === 0) {
+        alert('There is no reservation data to export.');
+        return;
+      }
+
+      // Define header
+      let csvContent = 'ID,Name,Phone,Email,Date,TimeSlots,Guests,Occasion,SpecialRequests,Status\n';
+
+      bookings.forEach(bk => {
+        // Sanitize strings from comma/quotes
+        const cleanName = `"${(bk.name || '').replace(/"/g, '""')}"`;
+        const cleanEmail = `"${(bk.email || '').replace(/"/g, '""')}"`;
+        const cleanRequests = `"${(bk.requests || '').replace(/"/g, '""')}"`;
+        const cleanOccasion = `"${(bk.occasion || '').replace(/"/g, '""')}"`;
+
+        csvContent += `${bk.id},${cleanName},${bk.phone},${cleanEmail},${bk.date},${bk.time},${bk.guests},${cleanOccasion},${cleanRequests},${bk.status}\n`;
+      });
+
+      // Trigger automatic file download
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.setAttribute('href', url);
+      link.setAttribute('download', `english_rasoi_reservations_${new Date().toISOString().split('T')[0]}.csv`);
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+  </script>
+</body>
+</html>
